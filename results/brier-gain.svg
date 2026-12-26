@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 405" width="960" height="405" role="img" aria-labelledby="title desc">
+<title id="title">Brier score gain by minute</title>
+<desc id="desc">LightGBM improves on the Brownian baseline at minutes 1, 3, 5 and 10. At minute 14, both intervals cross zero.</desc>
+<rect width="960" height="405" fill="#101e30" rx="14"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#eaf0f7">
+<text x="32" y="41" font-size="25" fill="#ffffff" text-anchor="start" font-weight="600">Brier score gain by checkpoint</text>
+<text x="32" y="69" font-size="16" fill="#c6d2de" text-anchor="start" font-weight="400">Brownian minus LightGBM   /   Positive values favor LightGBM</text>
+<line x1="640" y1="39" x2="658" y2="39" stroke="#f4c36b" stroke-width="3" stroke-linecap="round"/>
+<text x="666" y="44" font-size="15" fill="#f4c36b" text-anchor="start" font-weight="600">Fixed origin</text>
+<line x1="785" y1="39" x2="803" y2="39" stroke="#5edbcc" stroke-width="3" stroke-linecap="round"/>
+<text x="811" y="44" font-size="15" fill="#5edbcc" text-anchor="start" font-weight="600">Quarterly refit</text>
+<line x1="210.4" y1="96" x2="210.4" y2="336" stroke="#25394e" stroke-width="1" stroke-linecap="round"/>
+<text x="210.4" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">-0.0002</text>
+<line x1="296.0" y1="96" x2="296.0" y2="336" stroke="#93a5b8" stroke-width="2" stroke-linecap="round"/>
+<text x="296.0" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">0</text>
+<line x1="381.6" y1="96" x2="381.6" y2="336" stroke="#25394e" stroke-width="1" stroke-linecap="round"/>
+<text x="381.6" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">0.0002</text>
+<line x1="467.2" y1="96" x2="467.2" y2="336" stroke="#25394e" stroke-width="1" stroke-linecap="round"/>
+<text x="467.2" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">0.0004</text>
+<line x1="552.8" y1="96" x2="552.8" y2="336" stroke="#25394e" stroke-width="1" stroke-linecap="round"/>
+<text x="552.8" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">0.0006</text>
+<line x1="638.4" y1="96" x2="638.4" y2="336" stroke="#25394e" stroke-width="1" stroke-linecap="round"/>
+<text x="638.4" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">0.0008</text>
+<line x1="724.0" y1="96" x2="724.0" y2="336" stroke="#25394e" stroke-width="1" stroke-linecap="round"/>
+<text x="724.0" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">0.0010</text>
+<line x1="809.6" y1="96" x2="809.6" y2="336" stroke="#25394e" stroke-width="1" stroke-linecap="round"/>
+<text x="809.6" y="359" font-size="14" fill="#c6d2de" text-anchor="middle" font-weight="400">0.0012</text>
+<text x="34" y="124" font-size="17" fill="#ebf0f7" text-anchor="start" font-weight="600">Minute 1</text>
+<line x1="350.78" y1="110" x2="619.54" y2="110" stroke="#f4c36b" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="350.78" y1="106" x2="350.78" y2="114" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<line x1="619.54" y1="106" x2="619.54" y2="114" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="484.54" cy="110" r="5.5" fill="#f4c36b" stroke="#101e30" stroke-width="1.5"/>
+<line x1="363.32" y1="126" x2="638.28" y2="126" stroke="#5edbcc" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="363.32" y1="122" x2="363.32" y2="130" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<line x1="638.28" y1="122" x2="638.28" y2="130" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<circle cx="497.47" cy="126" r="5.5" fill="#5edbcc" stroke="#101e30" stroke-width="1.5"/>
+<text x="34" y="173" font-size="17" fill="#ebf0f7" text-anchor="start" font-weight="600">Minute 3</text>
+<line x1="499.74" y1="159" x2="808.06" y2="159" stroke="#f4c36b" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="499.74" y1="155" x2="499.74" y2="163" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<line x1="808.06" y1="155" x2="808.06" y2="163" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="658.49" cy="159" r="5.5" fill="#f4c36b" stroke="#101e30" stroke-width="1.5"/>
+<line x1="470.14" y1="175" x2="803.31" y2="175" stroke="#5edbcc" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="470.14" y1="171" x2="470.14" y2="179" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<line x1="803.31" y1="171" x2="803.31" y2="179" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<circle cx="641.52" cy="175" r="5.5" fill="#5edbcc" stroke="#101e30" stroke-width="1.5"/>
+<text x="34" y="222" font-size="17" fill="#ebf0f7" text-anchor="start" font-weight="600">Minute 5</text>
+<line x1="378.23" y1="208" x2="679.99" y2="208" stroke="#f4c36b" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="378.23" y1="204" x2="378.23" y2="212" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<line x1="679.99" y1="204" x2="679.99" y2="212" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="535.85" cy="208" r="5.5" fill="#f4c36b" stroke="#101e30" stroke-width="1.5"/>
+<line x1="382.85" y1="224" x2="679.11" y2="224" stroke="#5edbcc" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="382.85" y1="220" x2="382.85" y2="228" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<line x1="679.11" y1="220" x2="679.11" y2="228" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<circle cx="535.32" cy="224" r="5.5" fill="#5edbcc" stroke="#101e30" stroke-width="1.5"/>
+<text x="34" y="271" font-size="17" fill="#ebf0f7" text-anchor="start" font-weight="600">Minute 10</text>
+<line x1="419.07" y1="257" x2="647.6" y2="257" stroke="#f4c36b" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="419.07" y1="253" x2="419.07" y2="261" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<line x1="647.6" y1="253" x2="647.6" y2="261" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="532.38" cy="257" r="5.5" fill="#f4c36b" stroke="#101e30" stroke-width="1.5"/>
+<line x1="382.24" y1="273" x2="603.34" y2="273" stroke="#5edbcc" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="382.24" y1="269" x2="382.24" y2="277" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<line x1="603.34" y1="269" x2="603.34" y2="277" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<circle cx="492.38" cy="273" r="5.5" fill="#5edbcc" stroke="#101e30" stroke-width="1.5"/>
+<text x="34" y="320" font-size="17" fill="#ebf0f7" text-anchor="start" font-weight="600">Minute 14</text>
+<line x1="202.27" y1="306" x2="391.11" y2="306" stroke="#f4c36b" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="202.27" y1="302" x2="202.27" y2="310" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<line x1="391.11" y1="302" x2="391.11" y2="310" stroke="#f4c36b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="294.35" cy="306" r="5.5" fill="#f4c36b" stroke="#101e30" stroke-width="1.5"/>
+<line x1="238.02" y1="322" x2="428.97" y2="322" stroke="#5edbcc" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="238.02" y1="318" x2="238.02" y2="326" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<line x1="428.97" y1="318" x2="428.97" y2="326" stroke="#5edbcc" stroke-width="2" stroke-linecap="round"/>
+<circle cx="331.32" cy="322" r="5.5" fill="#5edbcc" stroke="#101e30" stroke-width="1.5"/>
+<text x="32" y="389" font-size="14" fill="#a4b7c8" text-anchor="start" font-weight="400">January–October 2026    /    95% intervals from 2,000 week-block resamples    /    44 weeks</text>
+</g></svg>
