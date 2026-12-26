@@ -4,7 +4,23 @@
 
 The distinction between **elapsed time** and **forecast horizon** matters here. At minute 5 there are 10 minutes left. At minute 14 there is only one. Every forecast refers to the same candle and the same opening midpoint.
 
-[Run the demo](#run-the-demo) · [Research design](docs/methods.md) · [Aggregate results](results/) · [Paper trading](docs/paper-trading.md)
+[Screenshots](#from-forecast-to-paper-trade) · [Run the demo](#run-the-demo) · [Research design](docs/methods.md) · [Aggregate results](results/) · [Paper trading](docs/paper-trading.md)
+
+## From forecast to paper trade
+
+### Gold Prediction
+
+At 08:35 UTC, the simulated gold candle has 10 minutes left. LightGBM estimates a **77.0%** chance of closing at or above the open. The Brownian baseline estimates **59.3%**. The timeline below the chart shows which forecasts are already available.
+
+![Standalone gold dashboard with midpoint candles, five forecast checkpoints and the two models’ Up and Down probabilities.](docs/screenshots/gold-prediction.png)
+
+### Polymarket paper trading
+
+Both models favor Up, but the price matters. With a simulated **60¢ ask**, the LightGBM account buys Up. The Brownian account skips the trade because its 59.3% estimate falls below the ask even before fees. The paper journal shows both decisions for the same five-minute checkpoint.
+
+![Six simulated accounts for the 3, 5 and 10 minute checkpoints. The journal shows a LightGBM fill and a Brownian rejection.](docs/screenshots/polymarket-paper-trading.png)
+
+Both screenshots use synthetic data. The [standalone demo](#open-the-local-dashboard) runs the gold dashboard. The paper trading panel is shown separately to illustrate the [simulator library](docs/paper-trading.md) and is not included in the demo UI.
 
 ## What did the model add?
 
